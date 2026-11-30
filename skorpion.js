@@ -56,6 +56,7 @@ const ITEMS = {
     continue: { kind: vscode.CompletionItemKind.Keyword, detail: 'Continue', doc: 'Continue loop.' },
     do:       { kind: vscode.CompletionItemKind.Keyword, detail: 'Do-While', doc: 'Do-while loop.', snippet: 'do {\n\t$0\n} while (${1:condition})' },
     in:       { kind: vscode.CompletionItemKind.Keyword, detail: 'In', doc: 'For-in loop keyword.' },
+    defer:    { kind: vscode.CompletionItemKind.Keyword, detail: 'Defer', doc: 'Executes code at the end of a function, guaranteed in all cases except for an emergency program termination (e.g., `os.exit()`, etc.).' },
     Promise:  { kind: vscode.CompletionItemKind.Keyword, detail: 'Promise', doc: 'Promise[T] — async value.', snippet: 'Promise[${1:value}]' },
     IknowIdo: { kind: vscode.CompletionItemKind.Keyword, detail: 'IknowIdo', doc: 'IknowIdo block.', snippet: 'IknowIdo {\n\t$0\n}' },
 

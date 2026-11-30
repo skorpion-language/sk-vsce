@@ -59,7 +59,7 @@
       "patterns": [
         {
           "name": "keyword.control",
-          "match": "\\b(if|elsif|else|while|for|in|case|try|catch|throw|return|break|continue|do|new|inherit|as|use|await|Promise)\\b"
+          "match": "\\b(if|elsif|else|while|for|in|case|try|catch|throw|return|break|continue|do|new|inherit|as|use|await|defer)\\b"
         },
         {
           "name": "storage.modifier",
@@ -117,7 +117,7 @@
       "patterns": [
         {
           "name": "support.function.builtin",
-          "match": "\\b(to_int|to_float|to_double|to_bool|to_string|type|length|detruncate)\\b(?=\\s*\\()"
+          "match": "\\b(to_int|to_float|to_double|to_bool|to_string|to_arr|to_char|type|detruncate|getConfig|getConfigField)\\b(?=\\s*\\()"
         }
       ]
     },
@@ -126,7 +126,7 @@
       "patterns": [
         {
           "name": "keyword.operator",
-          "match": "&&|\\|\\||-=|==|!=|<=|>=|\\.\\.\\.|\\.\\.|->|[+\\*/%<>=!?:$^]|#|&"
+          "match": "<<|>>|\\*\\*=|&&|\\|\\||\\+=|-=|\\*=|/=|%=|==|!=|<=|>=|\\.\\.\\.|\\.\\.|->|\\+\\+|--|\\*\\*|\\b(AND|OR|XOR|NAND|NOT)\\b|[+\\-*/%<>=!?:$^#~]"
         },
         {
           "name": "keyword.operator",
@@ -140,6 +140,14 @@
         {
           "name": "constant.numeric.hex",
           "match": "\\b0[xX][0-9a-fA-F]+\\b"
+        },
+        {
+          "name": "constant.numeric.bin",
+          "match": "\\b0[bB][0-1]+\\b"
+        },
+        {
+          "name": "constant.numeric.oct",
+          "match": "\\b0[oO][0-7]+\\b"
         },
         {
           "name": "constant.numeric.float",
