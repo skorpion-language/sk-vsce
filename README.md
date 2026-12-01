@@ -1,5 +1,8 @@
-  
-![logo](https://github.com/skorpion-language/sk-vsce/raw/main/images/card.png)
+<p align="center">
+  <img src="images/vsce-banner.png" alt="BANNER" width="60%">
+  <br>
+  <img src="https://img.shields.io/badge/LICENSE-APACHE--2.0-orange?style=for-the-badge" alt="LICENSE"> <img src="https://img.shields.io/badge/STABLE_RELEASE-NO-red?style=for-the-badge" alt="RELEASED">
+</p>
 
 ## Skorpion Extension
 Skorpion syntax highlighting extension for Visual Studio Code
