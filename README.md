@@ -4,10 +4,10 @@
   <img src="https://img.shields.io/badge/LICENSE-APACHE--2.0-orange?style=for-the-badge" alt="LICENSE"> <img src="https://img.shields.io/badge/STABLE_RELEASE-NO-red?style=for-the-badge" alt="RELEASED">
 </p>
 
-## Skorpion Extension
+# Skorpion Extension
 Skorpion syntax highlighting extension for Visual Studio Code
 
-Adding:
+#### Adding:
 - Syntax highlighting in Skorpion's files (`.sk`, `.spc`)
 - Skorpion's files (`.sk`, `.spc`) icons
 - IntelliSense (autocomplete, snippets, hover documentation)
